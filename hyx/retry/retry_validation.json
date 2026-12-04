@@ -1,0 +1,37 @@
+{
+  "retry_validation": {
+    "attempts": {
+      "max": 5,
+      "default": 3
+    },
+    "timeout": {
+      "min": 0,
+      "max_seconds": 600,
+      "default": 30
+    },
+    "backoff": {
+      "min": 1,
+      "default": 2
+    },
+    "on_error": {
+      "allowed": ["Yes", "No"],
+      "default": null
+    },
+    "call_type": {
+      "allowed": ["Rest api", "grpc", "graphql"],
+      "default": null
+    },
+    "max_concurrent": {
+      "min": 1,
+      "max": null,
+      "default": null
+    },
+    "exponential": {
+      "initial_min": 0,
+      "initial_max": 1,
+      "initial_default": null,
+      "base_default": null,
+      "x": null
+    }
+  }
+}
